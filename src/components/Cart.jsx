@@ -29,4 +29,4 @@ const Cart = () => {
     );
 };
 
-export default Cart;4
+export default Cart;
